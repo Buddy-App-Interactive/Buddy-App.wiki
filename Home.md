@@ -4,13 +4,18 @@
 
 ## Overview
 
-Advanced Chat Application, for bored, sad, depressed people. Optional anonymity features. 
+A chat application where people can create chat requests or accept chat requests in order to chat with (multiple) people. 
+
+### Features included in App
+- Login / Register with e-mail address.
+- Login / Register with random key for anonymity
+- Creating chat requests
+- Accepting chat requests from other users
+- Setting current mood
+- Updating profile
 
 ### Languages used for App
 - Kotlin
-- Javascript
-- HTML
-- CSS
 - XML
 
 ### Group Members:
