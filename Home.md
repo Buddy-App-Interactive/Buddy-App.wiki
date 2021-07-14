@@ -26,6 +26,8 @@ A chat application where people can create chat requests or accept chat requests
 - Node.js
 - Express
 - JWT Auth
+- Material Design
+- Special Bottom Navigation
 
 ### Group Members:
 - Raphael Burgstaller
