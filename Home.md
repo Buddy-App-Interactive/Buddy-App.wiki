@@ -20,6 +20,7 @@ A chat application where people can create chat requests or accept chat requests
 
 ### Technologies used
 - Android (Kotlin)
+- MongoDB
 - Socket.io
 - Rest Web Service
 - Node.js
