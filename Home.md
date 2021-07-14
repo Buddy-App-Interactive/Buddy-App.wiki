@@ -8,7 +8,7 @@ A chat application where people can create chat requests or accept chat requests
 
 ### Features included in App
 - Login / Register with e-mail address.
-- Login / Register with random key for anonymity
+- Login / Register with random key for anonymity (Only Username -> Login with Unique Login Key)
 - Creating chat requests
 - Accepting chat requests from other users
 - Setting current mood
