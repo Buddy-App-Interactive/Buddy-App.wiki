@@ -1,13 +1,11 @@
-
-# Usability
 The Usability was one of the main aspects of this app. We especially focused on the Gestalt Principles, for example:
 
 ![Visual grouping principles have been invented by Gestalt psychologists and  are based on human&#39;s innate … | Gestalt principles, Design thinking,  Principles of design](https://i.pinimg.com/originals/91/16/f9/9116f9b61df350db26bc895924b2a4bf.png)
 
 ## Project
-For a good UX we first planned the scope of the app. After the scope was set, a paper prototype was created and usability tested by friends, family and potential users. We used the results of this first test to create the Digital Prototype parrallel to the implementation. We did this because the usability problems were only minor. To enhance the Usability even more we used the [Material Design Guidelines](https://material.io/design/guidelines-overview). For example the Bottom Navigation with Floating action Button for the mood select was a quite new Matrial Design concept [(Bottom Navigation Guidelines)](https://material.io/components/app-bars-bottom)
+For a good UX we first planned the scope of the app. After the scope was set, a paper prototype was created and usability tested by friends, family and potential users. We used the results of this first test to create the Digital Prototype parrallel to the implementation. We did this because the usability problems were only minor. To enhance the Usability even more we used the [Material Design Guidelines](https://material.io/design/guidelines-overview). For example the Bottom Navigation with Floating action Button used for the mood select was a quite new Matrial Design concept [(Bottom Navigation Guidelines)](https://material.io/components/app-bars-bottom)
 
-After the implementation a second and more thourough usability test was conducted. 
+After the implementation a second and more thourough usability test was conducted. The most important findings can be found below:
 ### Paper/Digital Prototype - Usability Tests
 The Usability Tests where overwhelmingly positiv. Every tester liked the app and would like use it. The only complaints where that the chat is too simple for a chat application. This however can be fixed in future releases.
 Tester 1: Female, 24, Focus Group
