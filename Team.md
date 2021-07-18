@@ -10,6 +10,7 @@
 * Request create
 * Request update
 * Userdata Update
+* Karma points
 
 ## Lukas Kohlmaier
 * JWT Auth
