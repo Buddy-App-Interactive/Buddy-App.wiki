@@ -7,7 +7,7 @@ For a good UX we first planned the scope of the app. After the scope was set, a 
 
 After the implementation a second and more thourough usability test was conducted. The most important findings can be found below:
 ### Paper/Digital Prototype - Usability Tests
-The Usability Tests where overwhelmingly positiv. Every tester liked the app and would like use it. The only complaints where that the chat is too simple for a chat application. This however can be fixed in future releases.
+The Usability Tests where overwhelmingly positive. Every tester liked the app and would like use it. The only complaints where that the chat is too simple for a chat application. This however can be fixed in future releases.
 Tester 1: Female, 24, Focus Group
 Tester 2: Male, 22
 
